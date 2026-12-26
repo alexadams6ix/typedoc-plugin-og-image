@@ -1,0 +1,11 @@
+{
+	"name": "Shapes",
+	"entryPoints": ["src/index.ts"],
+	"readme": "README.md",
+	"projectDocuments": ["choosing-a-colour.md"],
+	"plugin": ["typedoc-plugin-og-image"],
+	"hostedBaseUrl": "https://alexadams6ix.github.io/typedoc-plugin-og-image/",
+	"includeVersion": true,
+	"githubPages": false,
+	"out": "out"
+}

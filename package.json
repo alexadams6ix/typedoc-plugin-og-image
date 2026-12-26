@@ -1,0 +1,18 @@
+{
+	"name": "typedoc-plugin-og-image",
+	"version": "1.0.0",
+	"description": "Draws a share picture (og:image) for every page of your docs while TypeDoc writes them. By [Imagera](https://imagera.ai/).",
+	"keywords": ["typedoc", "typedoc-plugin", "typedocplugin", "og-image", "open-graph", "social-card", "share-image", "twitter-card", "documentation"],
+	"homepage": "https://alexadams6ix.github.io/typedoc-plugin-og-image/",
+	"repository": { "type": "git", "url": "git+https://github.com/alexadams6ix/typedoc-plugin-og-image.git" },
+	"bugs": "https://github.com/alexadams6ix/typedoc-plugin-og-image/issues",
+	"license": "MIT",
+	"author": "Imagera (https://imagera.ai/)",
+	"type": "module",
+	"exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+	"files": ["index.js", "index.d.ts", "src", "fonts", "CHANGELOG.md"],
+	"engines": { "node": ">=20.15" },
+	"scripts": { "test": "node --test test/*.test.js" },
+	"dependencies": { "@resvg/resvg-js": "^2.6.2" },
+	"peerDependencies": { "typedoc": "0.26.x || 0.27.x || 0.28.x" }
+}
